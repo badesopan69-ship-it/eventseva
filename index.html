@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>इव्हेंट सेवा - बुकिंग, मॅनेजमेंट आणि इव्हेंट अनुभव</title>
+    <meta name="description" content="इव्हेंट सेवा: लग्न, वाढदिवस, कॉर्पोरेट इव्हेंट्ससाठी बुकिंग आणि प्लॅनिंग अॅप." />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="Event Seva - Make your event a pro" />
+    <meta property="og:description" content="Book weddings, parties, corporate events in just one click." />
+    <meta property="og:image" content="https://eventseva.com/images/banner.jpg" />
+    <meta property="og:url" content="https://eventseva.com/" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="keywords" content="इव्हेंट बुकिंग, इव्हेंट मॅनेजमेंट, event service app, event planning, event booking India" />
+    <link rel="canonical" href="https://tujhawebsite.com/" />
+    <meta name="author" content="EventSeva" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#10B981" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "इव्हेंट सेवा",
+      "url": "https://tujhawebsite.com/",
+      "logo": "/vite.svg",
+      "description": "इव्हेंट सेवा: लग्न, वाढदिवस, कॉर्पोरेट इव्हेंट्ससाठी बुकिंग आणि प्लॅनिंग अॅप.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+918767244752",
+        "contactType": "customer support"
+      }
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: '#10B981', // A modern green for primary actions
+              secondary: '#374151',
+              danger: '#EF4444',
+              light: '#F9FAFB',
+            },
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      /* Simple CSS Reset for cross-browser consistency */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      body, h1, h2, h3, h4, p, figure, blockquote, dl, dd {
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        min-height: 100vh;
+        text-rendering: optimizeSpeed;
+        line-height: 1.5;
+      }
+      img,
+      picture {
+        max-width: 100%;
+        display: block;
+      }
+      input, button, textarea, select {
+        font: inherit;
+      }
+      /* End of CSS Reset */
+
+      /* Page transition animation */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translate3d(0, 20px, 0);
+        }
+        to {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+        }
+      }
+      .page-transition-enter {
+        animation: fadeInUp 0.4s ease-in-out;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-white text-secondary">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').then(registration => {
+            console.log('SW registered: ', registration);
+          }).catch(registrationError => {
+            console.log('SW registration failed: ', registrationError);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
